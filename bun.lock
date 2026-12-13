@@ -26,7 +26,7 @@
       "dependencies": {
         "@typespec/compiler": "1.19.0",
         "@typespec/http": "1.19.0",
-        "@typespec/openapi": "1.18.0",
+        "@typespec/openapi": "1.19.0",
         "@typespec/openapi3": "1.18.0",
         "@typespec/rest": "0.87.0",
       },
@@ -352,7 +352,7 @@
 
     "@typespec/http": ["@typespec/http@1.19.0", "", { "peerDependencies": { "@typespec/compiler": "^1.19.0", "@typespec/streams": "^0.89.0" }, "optionalPeers": ["@typespec/streams"] }, "sha512-6g8iEFGpUkWmB0ySaHpnJTSM6fdstfXl0hzpyxckA6JaQq55pe3ZRzUH4D8KBtgDyFO5aCN9TrwDKn0JOmvBSg=="],
 
-    "@typespec/openapi": ["@typespec/openapi@1.18.0", "", { "peerDependencies": { "@typespec/compiler": "^1.18.0", "@typespec/http": "^1.18.0" } }, "sha512-b8zEqdZLqM2G6J0J0iACRfibVgVavBYib9qEqXkcJQSxT4QRKELMoa0LYia+qzmVwETq3is6xc6CcEU7RD/1JQ=="],
+    "@typespec/openapi": ["@typespec/openapi@1.19.0", "", { "peerDependencies": { "@typespec/compiler": "^1.19.0", "@typespec/http": "^1.19.0" } }, "sha512-tv201UnB3IaYKA86o3PR+njsTvUs8x51ZzHsSMHvjqbNYcskOVuIUHlZ7pSEGZg0pRRpbJfgjrL5fDpZ3/KlVg=="],
 
     "@typespec/openapi3": ["@typespec/openapi3@1.18.0", "", { "dependencies": { "@scalar/json-magic": "^0.17.0", "@scalar/openapi-parser": "^0.29.16", "@scalar/openapi-types": "^0.9.8", "@scalar/types": "^0.25.0", "@typespec/asset-emitter": "^0.79.3", "yaml": "^2.9.0" }, "peerDependencies": { "@typespec/compiler": "^1.18.0", "@typespec/events": "^0.88.0", "@typespec/http": "^1.18.0", "@typespec/json-schema": "^1.18.0", "@typespec/openapi": "^1.18.0", "@typespec/sse": "^0.88.0", "@typespec/streams": "^0.88.0", "@typespec/versioning": "^0.88.0", "@typespec/xml": "*" }, "optionalPeers": ["@typespec/events", "@typespec/json-schema", "@typespec/sse", "@typespec/streams", "@typespec/versioning", "@typespec/xml"], "bin": { "tsp-openapi3": "cmd/tsp-openapi3.js" } }, "sha512-eUgFB9bViCYu/NVW+m0JPUssWC0EloA+JEELyvbegNfIBmpH16oe+jYw0H6/UFy/KvaxAfAdmY3IrZMv0EujQA=="],
 
