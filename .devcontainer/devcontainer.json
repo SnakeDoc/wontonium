@@ -2,7 +2,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/devcontainers/spec/refs/heads/main/schemas/devContainer.schema.json",
   "name": "wonton",
-  "image": "ghcr.io/snakedoc/wontonium/devcontainer:latest@sha256:536de92e579994b877d92960d21133a892bfe9b86775629c7a01e02d9c92ee95",
+  "image": "ghcr.io/snakedoc/wontonium/devcontainer:latest@sha256:6d88dea53431f3e00ccc9efd94bdf035e86f5ecfde5c1887c574c84c5e9beb9d",
   "runArgs": ["--security-opt=label=disable", "--userns=keep-id"],
   "mounts": [
     "source=${localWorkspaceFolderBasename}-fish-cache,target=/home/wonton/.local/share/fish,type=volume"
